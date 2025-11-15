@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Recipe Search App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Recipe Search</h1>
+
+
+    <div class="controls">
+      <form id="searchForm" class="search-form">
+        <input id="searchInput" type="text" placeholder="Enter dish name (e.g., Arrabiata)" aria-label="Search" required>
+        <button id="searchBtn" type="submit">Search</button>
+      </form>
+
+      <div class="area-actions">
+        <button id="indianBtn" type="button">Show Indian Recipes</button>
+      </div>
+    </div>
+
+    <div id="message" class="message" aria-live="polite"></div>
+
+    <div id="results" class="results"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+:root{
+  --bg:#f7f7f7;
+  --card:#ffffff;
+  --accent:#ff6b35;
+  --text:#222;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+.container{
+  max-width:900px;
+  margin:36px auto;
+  padding:20px;
+}
+h1{margin:0 0 16px}
+.search-form{display:flex;gap:8px;margin-bottom:12px}
+.search-form input{flex:1;padding:10px 12px;border:1px solid #ddd;border-radius:6px;font-size:16px}
+.search-form button{padding:10px 16px;background:var(--accent);border:none;color:#fff;border-radius:6px;cursor:pointer}
+.message{min-height:20px;margin-bottom:12px;color:#555}
+.results{display:grid;grid-template-columns:1fr;gap:16px}
+.card{background:var(--card);border-radius:8px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,0.06);display:flex;gap:16px}
+.card img{width:220px;height:auto;border-radius:6px;object-fit:cover}
+.card .meta{flex:1}
+.meta h2{margin:0 0 8px}
+.meta .meta-row{font-size:14px;color:#666;margin-bottom:8px}
+.ingredients{margin:8px 0;padding-left:18px}
+.instructions{white-space:pre-wrap;color:#333}
+@media (max-width:640px){
+  .card{flex-direction:column}
+  .card img{width:100%}
+}
